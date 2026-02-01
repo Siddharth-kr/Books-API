@@ -1,0 +1,22 @@
+{
+  "name": "books-api",
+  "version": "1.0.0",
+  "description": "Minimal Books API using Node.js and MongoDB",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["nodejs", "express", "mongodb", "api"],
+  "author": "Siddharth Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.1.1",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
